@@ -1,0 +1,88 @@
+/* static/css/auth.css */
+body {
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.auth-inner {
+    max-width: 400px;
+    width: 100%;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(50, 50, 93, 0.1);
+}
+
+.auth-header {
+    background: linear-gradient(90deg, #21b0fc 0%, #3155ee 100%);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    border-radius: 12px 12px 0 0;
+}
+
+.auth-header .icon {
+    font-size: 2.7rem;
+    margin-bottom: 0.25rem;
+}
+
+.auth-header h3 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 0rem;
+    margin-top: 0rem;
+}
+
+button.btn-primary {
+    background: #21b0fc;
+    border: none;
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+button.btn-primary:hover {
+    background: #3155ee;
+}
+
+
+/* Applies to ALL input, select fields in your form */
+.auth-inner input,
+.auth-inner select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.25rem;
+    font-size: 1.12rem;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    transition: border 0.2s;
+}
+
+.auth-inner input:focus,
+.auth-inner select:focus {
+    outline: none;
+    border: 1.5px solid #21b0fc;
+}
+
+.auth-inner ::placeholder {
+    /* Modern browsers */
+    color: #888;
+    opacity: 1;
+    font-size: 1.08rem;
+    letter-spacing: 0.05em;
+}
